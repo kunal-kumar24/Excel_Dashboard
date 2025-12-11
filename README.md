@@ -1,0 +1,1 @@
+This is an end-to-end Excel project called the Hospital Emergency Room Dashboard. In this project, I created charts to show how many patients visit daily, the average waiting time to consult a doctor, how many patients are admitted or not admitted, and a gender-wise analysis of patient visits.
